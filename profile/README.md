@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/polettoespana/.github/main/profile/logo.png" width="80" alt="Poletto" /><br><br>
+<img src="https://raw.githubusercontent.com/polettoespana/.github/main/profile/logo.png" width="80" alt="Poletto Tech" /><br><br>
 
 <strong>Poletto 1976</strong> &nbsp;·&nbsp; <span>Elche, Spain</span>
 
