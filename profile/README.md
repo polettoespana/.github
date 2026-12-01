@@ -28,22 +28,14 @@ Our focus is simple: solve real apps and integration problems, like quantity-bas
 **[CartTrigger – Quantity Discounts](https://github.com/polettoespana/carttrigger-quantity-discounts)**
 <br>Automatic cart discounts triggered by item quantity. Configurable rules, category & SKU filters, coupon conflict modes. Zero dependencies.
 
-</td>
-<td width="50%" valign="top">
-
-**[CartTrigger – BAG](https://github.com/polettoespana/carttrigger-bag)**
-<br>Brand · Awards · Gallery. Extends the native brand taxonomy with custom fields, award badges and image galleries. Shortcodes, PHP helpers, drag & drop admin UI.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 **[CartTrigger – Holded Sync](https://github.com/polettoespana/carttrigger-holded-sync)** _(work in progress)_
 <br>Bidirectional sync with Holded ERP. Real-time product and stock push (WC → Holded), scheduled pull via Action Scheduler (Holded → WC). Tax-inclusive price handling, warehouse selection.
 
 </td>
 <td width="50%" valign="top">
+
+**[CartTrigger – BAG](https://github.com/polettoespana/carttrigger-bag)**
+<br>Brand · Awards · Gallery. Extends the native brand taxonomy with custom fields, award badges and image galleries. Shortcodes, PHP helpers, drag & drop admin UI.
 
 **[CartTrigger – Stripe](https://github.com/polettoespana/carttrigger-stripe)**
 <br>Stripe Payment Element gateway. Displays all payment methods enabled in your Stripe Dashboard — including Apple Pay, Google Pay, Klarna, Bizum and more. Express Checkout, webhooks, refunds. No Stripe SDK required.
